@@ -1,6 +1,10 @@
 # WORLD / BRIEF
 
-**Thursday 3 December 2026.** An original illustrated front page for [Make.fun’s one-day world-news bounty](https://make.fun/bounty/news-image-20261203). Local editorial preview only.
+**Thursday 3 December 2026.** An original illustrated front page for [Make.fun’s one-day world-news bounty](https://make.fun/bounty/news-image-20261203).
+
+[![make.fun bounty](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/A7mdMe/newsroom-entry-v3/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard)
+[![reward](https://make.fun/badge/news-image-20261203/A7mdMe/newsroom-entry-v3/reward.svg)](https://make.fun/bounty/news-image-20261203)
 
 - [Full front page](entry.png) · [actual 300-pixel export](preview-300.png) · [contest runner](main.ts)
 - The ordering gives Kyiv the lead, then puts the climate forecast and India’s proposed parliamentary ceiling in the first scan. The ten dispatches and the two footer sections follow. No story needs to be inferred from a picture alone.
